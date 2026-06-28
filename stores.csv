@@ -1,0 +1,9 @@
+store_id,store_name,city,region
+S01,RetailMart Connaught Place,Delhi,North
+S02,RetailMart Andheri West,Mumbai,West
+S03,RetailMart MG Road,Bengaluru,South
+S04,RetailMart Salt Lake,Kolkata,East
+S05,RetailMart Anna Nagar,Chennai,South
+S06,RetailMart Civil Lines,Jaipur,North
+S07,RetailMart Banjara Hills,Hyderabad,South
+S08,RetailMart Alkapuri,Ahmedabad,West
